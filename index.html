@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista | Fine Dining Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">BELLA <span>VISTA.</span></a>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#reservation" class="nav-btn">Book a Table</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <p class="eyebrow">WELCOME TO BELLA VISTA</p>
+        <h1>Where Every Meal<br>Becomes a <span>Memory.</span></h1>
+        <p class="hero-description">
+            Experience exceptional flavours, elegant surroundings
+            and unforgettable moments.
+        </p>
+        <div class="hero-buttons">
+            <a href="#menu" class="gold-btn">Explore Our Menu</a>
+            <a href="#about" class="outline-btn">Discover Our Story</a>
+        </div>
+    </div>
+    <div class="hero-bottom">AN EXTRAORDINARY DINING EXPERIENCE</div>
+</section>
+
+<section class="intro section" id="about">
+    <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant dining">
+        <div class="image-label">EST. 2020</div>
+    </div>
+
+    <div class="intro-content">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>A Passion for<br><span>Exceptional Dining.</span></h2>
+        <p>
+            At Bella Vista, we believe that great food brings people
+            together. Our restaurant combines carefully selected
+            ingredients, creative cooking and warm hospitality to
+            create a truly special dining experience.
+        </p>
+        <p>
+            Every dish is thoughtfully prepared, every detail matters,
+            and every visit is an opportunity to create a beautiful memory.
+        </p>
+        <a href="#contact" class="text-link">Discover More <span>↗</span></a>
+    </div>
+</section>
+
+<section class="menu-section section" id="menu">
+    <div class="section-heading">
+        <p class="eyebrow">A TASTE OF BELLA VISTA</p>
+        <h2>Our Signature <span>Menu</span></h2>
+        <p>Discover dishes crafted with passion and the finest ingredients.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="starter">Starters</button>
+        <button class="filter-btn" data-filter="main">Main Course</button>
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+    </div>
+
+    <div class="menu-grid">
+        <article class="food-card" data-category="starter">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh salad">
+            <div class="food-info">
+                <div><h3>Garden Fresh Salad</h3><span>STARTER</span></div>
+                <strong>$12</strong>
+                <p>Fresh greens, seasonal vegetables and house dressing.</p>
+            </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Grilled steak">
+            <div class="food-info">
+                <div><h3>Signature Grilled Steak</h3><span>MAIN COURSE</span></div>
+                <strong>$32</strong>
+                <p>Premium grilled steak with herbs and roasted vegetables.</p>
+            </div>
+        </article>
+
+        <article class="food-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Pasta">
+            <div class="food-info">
+                <div><h3>Creamy Italian Pasta</h3><span>MAIN COURSE</span></div>
+                <strong>$24</strong>
+                <p>Classic pasta with a rich creamy sauce and herbs.</p>
+            </div>
+        </article>
+
+       <article class="food-card" data-category="starter">
+    <img src="https://images.unsplash.com/photo-1547592180-86f9f6f4c3c9?auto=format&fit=crop&w=800&q=85"
+         alt="Chef's Special Soup"
+         onerror="this.src='https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=85'">
+
+    <div class="food-info">
+        <div>
+            <h3>Chef's Special Soup</h3>
+            <span>STARTER</span>
+        </div>
+        <strong>$10</strong>
+        <p>A comforting seasonal soup prepared by our chef.</p>
+    </div>
+</article>
+
+        <article class="food-card" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=85" alt="Chocolate dessert">
+            <div class="food-info">
+                <div><h3>Chocolate Delight</h3><span>DESSERT</span></div>
+                <strong>$14</strong>
+                <p>Rich chocolate dessert with a delicate finish.</p>
+            </div>
+        </article>
+
+        <article class="food-card" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Cream dessert">
+            <div class="food-info">
+                <div><h3>Classic Cream Dessert</h3><span>DESSERT</span></div>
+                <strong>$13</strong>
+                <p>A smooth and elegant dessert made for sweet moments.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="quote-section">
+    <p class="eyebrow">THE BELLA VISTA EXPERIENCE</p>
+    <h2>Good food. Great company.<br><span>Beautiful memories.</span></h2>
+</section>
+
+<section class="gallery section" id="gallery">
+    <div class="section-heading">
+        <p class="eyebrow">A GLIMPSE INSIDE</p>
+        <h2>Our <span>Gallery</span></h2>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant interior">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Fine dining food">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=85" alt="Restaurant atmosphere">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Dining table">
+    </div>
+</section>
+
+<section class="reservation section" id="reservation">
+    <div class="reservation-content">
+        <p class="eyebrow">YOUR TABLE AWAITS</p>
+        <h2>Make a <span>Reservation</span></h2>
+        <p>Join us for an unforgettable dining experience.</p>
+
+        <form id="reservationForm">
+            <div class="form-grid">
+                <input type="text" id="guestName" placeholder="Your Name" required>
+                <input type="email" id="guestEmail" placeholder="Your Email" required>
+                <input type="date" id="bookingDate" required>
+                <input type="time" id="bookingTime" required>
+                <select id="guestCount" required>
+                    <option value="">Number of Guests</option>
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4 Guests</option>
+                    <option>5 Guests</option>
+                    <option>6 Guests</option>
+                </select>
+                <input type="tel" id="guestPhone" placeholder="Phone Number" required>
+            </div>
+            <button type="submit" class="gold-btn">Request Reservation</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <div class="section-heading">
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2>Visit <span>Bella Vista</span></h2>
+    </div>
+
+    <div class="contact-grid">
+        <div><span>ADDRESS</span><h3>Colombo, Sri Lanka</h3></div>
+        <div><span>PHONE</span><h3>+94 77 123 4567</h3></div>
+        <div><span>OPENING HOURS</span><h3>Mon – Sun | 11 AM – 10 PM</h3></div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <a href="#" class="logo">BELLA <span>VISTA.</span></a>
+    <p>Fine dining. Beautiful memories.</p>
+    <p class="copyright">© <span id="year"></span> Bella Vista Restaurant. Demo website concept.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
